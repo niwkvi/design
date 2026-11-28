@@ -1,5 +1,9 @@
 # Design
 
-Multiple projects based on taken courses:
+Design exercises from various courses.
 
-[Baseline](https://baselinehq.com/course.html)
+## Projects
+
+### [Baseline](./Baseline/)
+
+A free course on design fundamentals: process and principles before specialised tools and skills ([baselinehq.com](https://baselinehq.com/course.html)).
